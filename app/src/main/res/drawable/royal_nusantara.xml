@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradasi Merah Darah ke Hitam -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#2B0505"
+                android:centerColor="#0A0101"
+                android:endColor="#000000"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Cahaya Emas -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#22B8860B"
+                android:endColor="#00000000"
+                android:type="radial"
+                android:gradientRadius="300dp" />
+        </shape>
+    </item>
+    <!-- Ornamen Batik -->
+    <item android:drawable="@drawable/pola_batik" />
+</layer-list>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <bitmap android:src="@drawable/bg_monas" android:gravity="clip_vertical|fill_horizontal" />
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#00080E21"
+                android:centerColor="#BB080E21"
+                android:endColor="#FF080E21"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <item>
+        <bitmap
+            android:src="@drawable/batik_sudut"
+            android:gravity="fill"
+            android:alpha="0.85" />
+    </item>
+</layer-list>
